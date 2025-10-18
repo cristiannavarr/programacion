@@ -1,0 +1,37 @@
+*{
+  padding: auto;
+}
+
+body{
+  background-image:url(https://www.nicepng.com/ourpic/u2w7w7w7t4a9e6a9_tiny-toothless-dibujos-de-chimuelo-a-lapiz/);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+
+}
+
+h1, h3{
+      text-decoration: underline;
+      text-align: center;
+      color: red (4,0,255,0.23);
+      background-color: darkblue;
+      width: 150px;
+      height: 50px;
+}
+
+h2, h4{
+     text-decoration: none;
+     width: 200px;
+     height: 50px;
+     color: blueviolet(0,0,0);
+     text-align: right;
+     background: #f00;
+     background: linear-gradient(0deg, rgb(153, 0, 255))0deg, rgba(rgb(8, 2, 2), rgb(10, 77, 10));
+}
+
+  p {
+      text-align: left;
+      font-size: 25xp;
+}
+
+
